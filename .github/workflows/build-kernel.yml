@@ -18,9 +18,6 @@ jobs:
         with:
           fetch-depth: 1
           submodules: recursive
-    
-      - name: Update submodules
-        run: git submodule update --remote
 
       - name: Cache toolchain
         id: toolchain-cache
