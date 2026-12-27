@@ -21,7 +21,7 @@ export ARCH=arm64
 
 perform_clean() {
     echo "🧹 Cleaning up..."
-    make O="$OUT" LLVM=1 mrproper
+    make O="$OUT" LLVM=1 CONFIG_KSU_MANUAL_HOOK=y mrproper
     echo "✅ Clean complete."
 }
 
