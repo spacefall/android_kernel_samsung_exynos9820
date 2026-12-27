@@ -5,8 +5,8 @@ on:
   workflow_dispatch:
 
 env:
-  CLANG_VERSION: clang-r584948
-  CLANG_URL: "https://android.googlesource.com/platform/prebuilts/clang/host/linux-x86/+archive/mirror-goog-main-llvm-toolchain-source/clang-r584948.tar.gz"
+  CLANG_VERSION: clang-r563880c
+  CLANG_URL: "https://android.googlesource.com/platform/prebuilts/clang/host/linux-x86/+archive/f8439f0628d799092dd07df440a6334cab28939c/clang-r563880c.tar.gz"
 
 jobs:
   build:
@@ -18,10 +18,7 @@ jobs:
         with:
           fetch-depth: 1
           submodules: recursive
-    
-      - name: Update submodules
-        run: git submodule update --remote
-
+  
       - name: Cache toolchain
         id: toolchain-cache
         uses: actions/cache@v5
