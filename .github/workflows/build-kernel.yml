@@ -37,6 +37,12 @@ jobs:
       - name: Get ccache
         uses: hendrikmuhs/ccache-action@v1.2.23
 
+      - name: Last minute patching
+        run: |
+          set -euo pipefail
+          chmod +x patches/patch.sh
+          ./patches/patch.sh
+
       - name: Build kernel
         run: |
           set -euo pipefail
