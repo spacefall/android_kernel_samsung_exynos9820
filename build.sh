@@ -6,7 +6,9 @@ OUT="out"
 CONFIGS=(
     "exynos9820-beyondx_defconfig"
     "kernelsu.config"
-    "lto.config"
+    # "lto.config"
+    # "droidspaces.config"
+    "additional.config"
 )
 ADDITIONAL_BUILD_FLAGS=(
     "LLVM_IAS=1"
