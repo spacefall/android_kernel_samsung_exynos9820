@@ -1699,6 +1699,7 @@ static long kernel_waitid(int which, pid_t upid, struct waitid_info *infop,
 		pid = pidfd_get_pid(upid);
 		if (IS_ERR(pid))
 			return PTR_ERR(pid);
+		break;
 	default:
 		return -EINVAL;
 	}
