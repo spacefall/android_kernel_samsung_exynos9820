@@ -6,7 +6,6 @@ OUT="out"
 CONFIGS=(
     "exynos9820-beyondx_defconfig"
     "kernelsu.config"
-    # "lto.config"
     # "droidspaces.config"
     "additional.config"
 )
