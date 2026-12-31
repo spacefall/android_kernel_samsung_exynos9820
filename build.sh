@@ -1,12 +1,12 @@
 #!/bin/bash
 # Loosely based on https://github.com/LeDrew2017/FreeRunnerKernel/blob/7a99c2fe668a064942d124d805e79034674757a6/build.sh
-
+set -eo pipefail
 DEVICE="beyondx"
 OUT="out"
 CONFIGS=(
     "exynos9820-beyondx_defconfig"
     "kernelsu.config"
-    # "droidspaces.config"
+    "droidspaces.config"
     "additional.config"
 )
 ADDITIONAL_BUILD_FLAGS=(
